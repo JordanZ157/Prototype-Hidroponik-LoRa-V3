@@ -49,7 +49,7 @@ Repositori ini berisi kode sumber dan dokumentasi untuk project UAS Mata Kuliah 
 
 1.  Clone repositori ini:
     ```bash
-    git clone [https://github.com/JordanZ157/Prototype-Hidroponik-LoRa-V3.git](https://github.com/username-anda/Prototype-Hidroponik-LoRa-V3.git)
+    git clone https://github.com/JordanZ157/Prototype-Hidroponik-LoRa-V3.git
     ```
 2.  Buka file `Transmitter.ino` untuk board yang terhubung ke sensor.
 3.  Buka file `Receiver.ino` untuk board yang berfungsi sebagai gateway/display.
